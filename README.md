@@ -410,3 +410,12 @@ portracker supports multiple languages via `messages_*.properties` resource bund
 2. Translate all ~400 keys
 3. Open a PR with `i18n: zh` in title
 4. A native speaker reviews before merge
+
+
+## Compatibility
+Behavior differs across runtime versions.
+Check release notes before upgrading to new versions.
+## Contributing
+Compatibility fixes and feature PRs are appreciated.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
