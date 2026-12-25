@@ -433,3 +433,29 @@ Compatibility fixes and feature PRs are appreciated.
 | **Controller** | HTTP endpoint handler |
 | **Persistence** | Database/storage concerns |
 | **Projection** | Optimized read model for specific queries |
+
+
+## IDE Setup
+
+### IntelliJ IDEA (Recommended)
+Install these plugins:
+- ✅ **Lombok** (required)
+- ✅ **Spring Boot** (bundled in Ultimate)
+- ✅ **Database Tools & SQL**
+- ✅ **Docker**
+- ✅ **GitToolBox** (optional, but nice)
+
+Run configuration → VM options:
+```
+-Dspring.profiles.active=dev
+-Xms512m -Xmx2048m
+```
+
+### VS Code
+Extensions:
+- ✅ Language Support for Java by Red Hat
+- ✅ Spring Boot Extension Pack
+- ✅ Lombok Annotations Support
+- ✅ Docker
+
+Debug launch configs included in `.vscode/`.
